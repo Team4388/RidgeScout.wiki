@@ -30,15 +30,6 @@ For reference:
 #####
 **When you edit the fields, or a single fields, make sure to select the save button every single time, or else it will not save. This is meant as a measure to prevent accidental changes to the fields.**
 
----
-
-For reference:
-- String = Text
-- String array = A list of text
-- Boolean = True or False value
-
----
-
 #### Types of fields
 
 ##### Slider
