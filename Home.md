@@ -1,6 +1,7 @@
 Welcome to the ScoutingApp2025 wiki!
 
 [Installation](https://github.com/Team4388/ScoutingApp2025/wiki/Installation)
+[Quick start](https://github.com/Team4388/ScoutingApp2025/wiki/Quick-start)
 
 ### Usage
 - [Scouting](https://github.com/Team4388/ScoutingApp2025/wiki/Usage-%E2%80%90-Scouting)
