@@ -6,6 +6,7 @@ The process for scouters doing scouting is really quite simple. From the "Scouti
 
 ##### Match scouting
 - There are a list of fields that can be entered for each robot.
+- By clicking on the header for a field, the field be disabled.
 - The "Next" and "Back" buttons let users increment and decrement which match they are scouting.
 - The header is ether red or green, signifying if the data is saved or not. 
 - The data will automatically save after 2 seconds of inactivity after interacting with an input
