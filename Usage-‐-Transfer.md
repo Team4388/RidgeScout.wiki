@@ -48,3 +48,9 @@ This is fairly simple, this lets users download the event data from TBA, and act
 - Please note that not all of the pre and post season events have qualification matches released
 - Currently, there is no way to edit the year of the matches.
 ---
+
+##### Sync
+Cross device synchronization using a remote FTP server. Make sure to configure this in settings.
+- Currently, due to a problem, there is a one minute cooldown on the FTP button.
+See [Usage](https://github.com/Team4388/ScoutingApp2025/wiki/Usage-%E2%80%90-Transfer-%E2%80%90-FTP-Config)
+---
