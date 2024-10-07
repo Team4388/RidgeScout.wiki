@@ -16,7 +16,7 @@ sudo mkdir /ftp/
 sudo chmod 577 /ftp/
 cd /ftp
 sudo mkdir RidgeScout
-sudo chmod 777 Ridgescout
+sudo chmod 777 RidgeScout
 ```
 This is the configuration of `/etc/vsftpd.conf` that we use:
 ```
