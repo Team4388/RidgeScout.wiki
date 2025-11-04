@@ -8,7 +8,7 @@ After downloading an APK from the releases tab in GitHub, go to the "Files" app 
 <img width="800" height="500" alt="Screenshot 2025-11-04 at 9 58 53 AM" src="https://github.com/user-attachments/assets/9bbc90d7-10c9-410f-9b54-540ceb05bdd1" />
 
 
-### F-droid
+## F-droid
 F-droid is the easiest way to install the scouting app. The downside is that the app may not be up to data with the latest release all the time. 
 After installing the F-Droid app, search "RidgeScout" in the search menu, and install.
 - Fdroid store download link: https://f-droid.org/F-Droid.apk
