@@ -4,8 +4,8 @@ There are two main ways to install releases of this application, Via F-Droid and
 ## APK
 APKs are the most up to date way to install the app. The downside is the app doesn't auto update.
 After downloading an APK from the releases tab in GitHub, go to the "Files" app in android. Click on the most recently downloaded apk, Android may or may not require that you allow the files app to install applications while doing so.
-<img width="1418" height="805" alt="Screenshot 2025-11-04 at 9 57 59 AM" src="https://github.com/user-attachments/assets/a414639b-fda7-46bf-8c7e-364ba6bec6f6" />
-<img width="1314" height="663" alt="Screenshot 2025-11-04 at 9 58 53 AM" src="https://github.com/user-attachments/assets/9bbc90d7-10c9-410f-9b54-540ceb05bdd1" />
+<img width="800" height="800" alt="Screenshot 2025-11-04 at 9 57 59 AM" src="https://github.com/user-attachments/assets/a414639b-fda7-46bf-8c7e-364ba6bec6f6" />
+<img width="800" height="800" alt="Screenshot 2025-11-04 at 9 58 53 AM" src="https://github.com/user-attachments/assets/9bbc90d7-10c9-410f-9b54-540ceb05bdd1" />
 
 
 ### F-droid
