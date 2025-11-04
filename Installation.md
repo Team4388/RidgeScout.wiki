@@ -1,5 +1,5 @@
 # Installation
-There are two main ways to install releases of this application, Via F-Droid and via APKs.
+There are two main ways to install releases of this application, Via [F-Droid](https://github.com/Team4388/RidgeScout/wiki/Installation#f-droid) and via APKs.
 
 ## APK
 APKs are the most up to date way to install the app. The downside is the app doesn't auto update.
