@@ -19,7 +19,7 @@ For reference:
 
 ---
 
-#### Types of fields
+### Types of fields
 #####
 **When you edit the fields, or a single field, make sure to select the save button every single time, or else it will not save. This is meant as a measure to prevent accidental changes to the fields.**
 
