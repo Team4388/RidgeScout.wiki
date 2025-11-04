@@ -1,14 +1,16 @@
-The field editor is self explanatory, letting users reorder the positions of each field in the menu, edit the default value, and add or remove fields from the data.
+The field editor is self-explanatory, letting users reorder the positions of each field in the menu, edit the default value, and add or remove fields from the data.
 ### Admin - Data - Fields
-This is the way to edit what data scouters are collecting.
+This is the way to edit what data scouts are collecting.
 "Fields" refers to the list of types of input that scouters have access to.
-The app handles scouting data via an incremental versioning system, meaning each change to the fields are logged and data can be revived from previous versions.
+The app handles scouting data via an incremental versioning system, meaning each change to the fields is logged,
+***
+ and data can be retrieved from previous versions.
 
-When opening the fields menu, there are two options to select the different fields entered for both pit and match scouting.
+Under the settings - Admin tab, there are two buttons: edit pit fields and edit match fields.
 
-The field editor is self explanatory, letting users reorder the positions of each field in the menu, edit the default value, and add or remove fields from the data.
+The field editor is self-explanatory, letting users reorder the positions of each field in the menu, edit the default value, and add or remove fields from the data.
 
-**When you edit the fields, or a single fields, make sure to select the save button every single time, or else it will not save. This is meant as a measure to prevent accidental changes to the fields.**
+**When you edit the fields, or a single field, make sure to select the save button every single time, or else it will not save. This is meant as a measure to prevent accidental changes to the fields.**
 
 ---
 
@@ -21,7 +23,7 @@ For reference:
 
 #### Types of fields
 #####
-**When you edit the fields, or a single fields, make sure to select the save button every single time, or else it will not save. This is meant as a measure to prevent accidental changes to the fields.**
+**When you edit the fields, or a single field, make sure to select the save button every single time, or else it will not save. This is meant as a measure to prevent accidental changes to the fields.**
 
 ##### Slider
 A slider with discrete input
