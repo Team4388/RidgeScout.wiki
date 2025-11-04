@@ -2,7 +2,7 @@
 Ridgebotics scouts matches with 6 scouters, one per robot. There is sometimes a seventh scouter that is writing a scouting report while the others are scouting a match. 
 
 #### Usage
-From the "Scouting" tab, there are three options: ["Match scouting"](url), ["Pit scouting"](url), and ["Status"](url)
+From the "Scouting" tab, there are three options: ["Match scouting"](https://github.com/Team4388/RidgeScout/wiki/Usage-%E2%80%90-Scouting#match-scouting), ["Pit scouting"](url), and ["Status"](url)
 
 ##### Match scouting
 - There are a list of fields that can be entered for each robot.
