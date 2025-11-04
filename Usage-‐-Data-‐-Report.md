@@ -1,8 +1,3 @@
 # Usage - Data - Report
 A menu that lets scouters more easily write reports to the drive team about scouting data
-
-**This is not done yet! and is not currently available in the app**
-
-Things that may be included:
-- A dropdown and checkboxes and other stuff that will let users more quickly write text about the data
-- AI overview of scouting data
+While in the Data menu, there is a REPORT button in the bottom-right corner. Clicking it opens a menu with the next match your team is playing. Type in relevant information about the teams, and then click the copy button in the far bottom-left of the screen.
