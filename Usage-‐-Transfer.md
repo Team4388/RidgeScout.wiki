@@ -1,6 +1,4 @@
 ## Usage - Transfer
-
-The transfer menu lets scouters transfer scouting data between devices
 ---
 ### File types:
 This is a list of the file extensions that are used inside the app:
