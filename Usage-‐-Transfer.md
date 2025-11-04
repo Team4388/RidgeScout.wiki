@@ -43,7 +43,7 @@ This is meant as a scouting data transfer method over team communication platfor
 ---
 
 #### TBA
-[The Blue Alliance](https://www.thebluealliance.com/)
+[The Blue Alliance](https://www.thebluealliance.com/).
 This is fairly simple; this lets users download the event data from TBA and acts as the initial data download for the app.
 - Please note that not all of the pre- and post-season events have qualification matches released
 - Currently, there is no way to edit the year of the matches.
