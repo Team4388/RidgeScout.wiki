@@ -1,5 +1,5 @@
 The field editor is self-explanatory, letting users reorder the positions of each field in the menu, edit the default value, and add or remove fields from the data.
-### Admin - Data - Fields
+### Usage - Data - Fields
 This is the way to edit what data scouts are collecting.
 "Fields" refers to the list of types of input that scouters have access to.
 The app handles scouting data via an incremental versioning system, meaning each change to the fields is logged, and data can be retrieved from previous versions.
