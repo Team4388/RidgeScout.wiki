@@ -2,9 +2,7 @@ The field editor is self-explanatory, letting users reorder the positions of eac
 ### Admin - Data - Fields
 This is the way to edit what data scouts are collecting.
 "Fields" refers to the list of types of input that scouters have access to.
-The app handles scouting data via an incremental versioning system, meaning each change to the fields is logged,
-***
- and data can be retrieved from previous versions.
+The app handles scouting data via an incremental versioning system, meaning each change to the fields is logged, and data can be retrieved from previous versions.
 
 Under the settings - Admin tab, there are two buttons: edit pit fields and edit match fields.
 
